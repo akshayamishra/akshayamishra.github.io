@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Real Estate vs. Stocks Simulator</title>
-  <meta name="claude:search" content="Interactive calculator comparing three choices for a rental property in Canada: sell and invest in stocks, hold with a standard 25-year mortgage, or keep a constant loan-to-value and invest the borrowed equity. Sliders for price, mortgage, rent, rates and tax update a wealth chart and a year-by-year table. White cards with blue accents. Also known as a rent or sell calculator or Smith Maneuver simulator." />
+  <meta name="claude:search" content="Interactive calculator comparing three choices for a rental property in Canada: sell and invest in stocks, hold with a standard 25-year mortgage, or keep a constant loan-to-value and invest the borrowed equity. Sliders for price, mortgage, rent, rates and tax update a wealth chart and a year-by-year table. Risk buttons show the effect of rate jumps, unpaid rent, losses and market falls. White cards with blue accents. Also known as a rent or sell calculator or Smith Maneuver simulator." />
   <!-- Tailwind CSS v3, compiled to only the classes this page uses. Adding new classes means recompiling. -->
-  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.visible{visibility:visible}.fixed{position:fixed}.relative{position:relative}.sticky{position:sticky}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.z-30{z-index:30}.col-span-2{grid-column:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:.25rem}.mt-3{margin-top:.75rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-2{height:.5rem}.h-3{height:.75rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-\[300px\]{height:300px}.max-h-\[420px\]{max-height:420px}.min-h-screen{min-height:100vh}.w-2{width:.5rem}.w-3{width:.75rem}.w-32{width:8rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.grow{flex-grow:1}.rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-2{-moz-column-gap:.5rem;column-gap:.5rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-y-1{row-gap:.25rem}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-200\/90{border-color:hsla(48,97%,77%,.9)}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254/var(--tw-border-opacity,1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-200\/80{border-color:rgba(226,232,240,.8)}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-50\/70{background-color:rgba(255,251,235,.7)}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.bg-blue-50\/30{background-color:rgba(239,246,255,.3)}.bg-blue-50\/40{background-color:rgba(239,246,255,.4)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-500{--tw-bg-opacity:1;background-color:rgb(100 116 139/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-2{padding-bottom:.5rem}.pb-4{padding-bottom:1rem}.pt-2{padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-900\/90{color:rgba(120,53,15,.9)}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3/var(--tw-text-opacity,1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253/var(--tw-text-opacity,1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.outline{outline-style:solid}.blur{--tw-blur:blur(8px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-slate-50\/80:hover{background-color:rgba(248,250,252,.8)}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246/var(--tw-border-opacity,1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-blue-100:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(219 234 254/var(--tw-ring-opacity,1))}@media not all and (min-width:1280px){.max-xl\:order-first{order:-9999}}@media not all and (min-width:1024px){.max-lg\:order-1{order:1}.max-lg\:order-2{order:2}.max-lg\:order-3{order:3}.max-lg\:order-4{order:4}.max-lg\:contents{display:contents}}@media (min-width:640px){.sm\:inline-flex{display:inline-flex}.sm\:h-\[400px\]{height:400px}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-4{gap:1rem}.sm\:gap-6{gap:1.5rem}.sm\:space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:hidden{display:none}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}.lg\:space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.lg\:py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.lg\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width:1280px){.xl\:col-span-1{grid-column:span 1/span 1}.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.xl\:text-xs{font-size:.75rem;line-height:1rem}}</style>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.visible{visibility:visible}.fixed{position:fixed}.relative{position:relative}.sticky{position:sticky}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.top-0{top:0}.z-30{z-index:30}.col-span-2{grid-column:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.\!mt-auto{margin-top:auto!important}.mb-1{margin-bottom:.25rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:.25rem}.mt-3{margin-top:.75rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-2{height:.5rem}.h-3{height:.75rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-\[300px\]{height:300px}.max-h-\[420px\]{max-height:420px}.min-h-\[44px\]{min-height:44px}.min-h-screen{min-height:100vh}.w-2{width:.5rem}.w-3{width:.75rem}.w-32{width:8rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.flex-1{flex:1 1 0%}.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.grow{flex-grow:1}.rotate-180{--tw-rotate:180deg;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-x-2{-moz-column-gap:.5rem;column-gap:.5rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-y-1{row-gap:.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-200\/90{border-color:hsla(48,97%,77%,.9)}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254/var(--tw-border-opacity,1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-200\/80{border-color:rgba(226,232,240,.8)}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-50\/70{background-color:rgba(255,251,235,.7)}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.bg-blue-50\/30{background-color:rgba(239,246,255,.3)}.bg-blue-50\/40{background-color:rgba(239,246,255,.4)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-500{--tw-bg-opacity:1;background-color:rgb(100 116 139/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-2{padding-bottom:.5rem}.pb-4{padding-bottom:1rem}.pt-2{padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-900\/90{color:rgba(120,53,15,.9)}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3/var(--tw-text-opacity,1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253/var(--tw-text-opacity,1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.outline{outline-style:solid}.blur{--tw-blur:blur(8px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-slate-50\/80:hover{background-color:rgba(248,250,252,.8)}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246/var(--tw-border-opacity,1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-blue-100:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(219 234 254/var(--tw-ring-opacity,1))}@media not all and (min-width:1280px){.max-xl\:order-first{order:-9999}}@media not all and (min-width:1024px){.max-lg\:order-1{order:1}.max-lg\:order-2{order:2}.max-lg\:order-3{order:3}.max-lg\:order-4{order:4}.max-lg\:contents{display:contents}}@media (min-width:640px){.sm\:inline-flex{display:inline-flex}.sm\:h-\[400px\]{height:400px}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-4{gap:1rem}.sm\:gap-6{gap:1.5rem}.sm\:space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:hidden{display:none}.lg\:min-h-\[36px\]{min-height:36px}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}.lg\:space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.lg\:py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.lg\:text-3xl{font-size:1.875rem;line-height:2.25rem}.lg\:text-xs{font-size:.75rem;line-height:1rem}}@media (min-width:1280px){.xl\:col-span-1{grid-column:span 1/span 1}.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.xl\:text-xs{font-size:.75rem;line-height:1rem}}</style>
   <!-- Chart.js 4.4.3 -->
   <script>/*!
  * Chart.js v4.4.3
@@ -94,6 +94,22 @@
       body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); } /* room for the results bar */
     }
     #mobileResults { padding-bottom: calc(8px + env(safe-area-inset-bottom)); }
+    #riskDialog {
+      width: min(640px, calc(100vw - 24px));
+      max-height: calc(100vh - 48px);
+      max-height: calc(100dvh - 48px);
+      margin: auto;
+      padding: 0;
+      border: 0;
+      border-radius: 16px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      color: #0f172a;
+      background: #ffffff;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.3);
+    }
+    #riskDialog::backdrop { background: rgba(15, 23, 42, 0.55); }
+    button:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
     /* Year column stays put while the table scrolls sideways */
     .table-container tr > :first-child {
       position: sticky;
@@ -238,7 +254,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-start">
 
       <!-- Left Column: User Input Panel -->
-      <aside class="max-lg:order-2 min-w-0 lg:col-span-4 space-y-4">
+      <aside class="max-lg:order-3 min-w-0 lg:col-span-4 space-y-4">
 
         <!-- Card 1: Property Details -->
         <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-5 space-y-4">
@@ -427,8 +443,8 @@
         </div>
 
         <!-- Strategy Explanation Cards -->
-        <div class="max-lg:order-3 grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4">
-          <div class="bg-white rounded-xl border border-slate-200/80 p-4 space-y-1.5">
+        <div class="max-lg:order-2 grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4">
+          <div class="flex flex-col bg-white rounded-xl border border-slate-200/80 p-4 space-y-1.5">
             <div class="flex items-center gap-2">
               <span class="w-3 h-3 rounded-full bg-slate-500"></span>
               <h3 class="text-xs font-bold text-slate-900">1. Sell Today &amp; 100% Stocks</h3>
@@ -436,8 +452,14 @@
             <p class="text-[11px] text-slate-500 leading-relaxed">
               Sells the property at Year 0, deducts selling costs and capital gains tax, pays off your current mortgage, and invests the rest in stocks.
             </p>
+            <div class="!mt-auto pt-2">
+              <button type="button" data-risk="sell" aria-haspopup="dialog" aria-label="See risks: Sell and stocks"
+                class="risk-btn w-full inline-flex items-center justify-center gap-1.5 min-h-[44px] lg:min-h-[36px] px-3 rounded-lg border border-rose-200 bg-rose-50 hover:bg-rose-100 text-rose-800 text-sm lg:text-xs font-semibold transition-colors cursor-pointer">
+                See risks
+              </button>
+            </div>
           </div>
-          <div class="bg-white rounded-xl border border-slate-200/80 p-4 space-y-1.5">
+          <div class="flex flex-col bg-white rounded-xl border border-slate-200/80 p-4 space-y-1.5">
             <div class="flex items-center gap-2">
               <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
               <h3 class="text-xs font-bold text-slate-900">2. Hold (Standard 25-Yr Paydown)</h3>
@@ -445,8 +467,14 @@
             <p class="text-[11px] text-slate-500 leading-relaxed">
               Keeps the property and amortizes your current mortgage balance over 25 years with no refinancing. After-tax rental cash flow is invested in stocks; a shortfall counts as money you could have invested.
             </p>
+            <div class="!mt-auto pt-2">
+              <button type="button" data-risk="std" aria-haspopup="dialog" aria-label="See risks: Standard hold"
+                class="risk-btn w-full inline-flex items-center justify-center gap-1.5 min-h-[44px] lg:min-h-[36px] px-3 rounded-lg border border-rose-200 bg-rose-50 hover:bg-rose-100 text-rose-800 text-sm lg:text-xs font-semibold transition-colors cursor-pointer">
+                See risks
+              </button>
+            </div>
           </div>
-          <div class="bg-blue-50/40 rounded-xl border border-blue-200 p-4 space-y-1.5">
+          <div class="flex flex-col bg-blue-50/40 rounded-xl border border-blue-200 p-4 space-y-1.5">
             <div class="flex items-center gap-2">
               <span class="w-3 h-3 rounded-full bg-blue-600"></span>
               <h3 class="text-xs font-bold text-blue-900">3. Constant LTV + Recycled Stocks</h3>
@@ -454,6 +482,12 @@
             <p class="text-[11px] text-slate-600 leading-relaxed">
               Rebalances debt immediately to your target LTV (investing any cash-out headroom above your current mortgage) and recycles ongoing appreciation into stocks each year. Interest-only; cash flow is treated the same way as in strategy 2. Debt is never paid down if the property falls in value.
             </p>
+            <div class="!mt-auto pt-2">
+              <button type="button" data-risk="ltv" aria-haspopup="dialog" aria-label="See risks: Constant LTV"
+                class="risk-btn w-full inline-flex items-center justify-center gap-1.5 min-h-[44px] lg:min-h-[36px] px-3 rounded-lg border border-rose-200 bg-rose-50 hover:bg-rose-100 text-rose-800 text-sm lg:text-xs font-semibold transition-colors cursor-pointer">
+                See risks
+              </button>
+            </div>
           </div>
         </div>
 
@@ -521,6 +555,15 @@
       Educational financial simulator only — not legal, tax, or investment advice. Consult a CPA and licensed mortgage professional before executing leveraged investing strategies.
     </footer>
   </div>
+
+  <!-- Risk panel, filled in by openRisks() -->
+  <dialog id="riskDialog" aria-labelledby="riskTitle">
+    <div class="sticky top-0 bg-white border-b border-slate-200 px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <h2 id="riskTitle" class="text-lg font-bold text-slate-900"></h2>
+      <button id="riskClose" type="button" class="shrink-0 min-h-[44px] px-4 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold cursor-pointer">Close</button>
+    </div>
+    <div id="riskBody" class="px-4 sm:px-6 py-4 space-y-3"></div>
+  </dialog>
 
   <!-- Phones and tablets: results stay visible while inputs change -->
   <div id="mobileResults" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 px-3 pt-2">
@@ -590,22 +633,32 @@
       };
     }
 
-    function remainingBalance25Yr(principal, annualRatePct, year) {
-      if (principal <= 0) return 0;
-      if (year <= 0) return principal;
-      if (year >= 25) return 0;
-      const r = annualRatePct / 100 / 12;
-      const n = 300;
-      const p = year * 12;
-      if (r <= 0) return Math.max(0, principal * (1 - p / n));
-      return Math.max(0, principal * ((Math.pow(1 + r, n) - Math.pow(1 + r, p)) / (Math.pow(1 + r, n) - 1)));
+    // One year of a level-payment mortgage, with the payment reset to clear the balance over yearsLeft
+    function mortgageYear(balance, annualRate, yearsLeft) {
+      if (balance <= 0 || yearsLeft <= 0) return { balance: 0, payments: 0, interest: 0 };
+      const r = annualRate / 12;
+      const n = yearsLeft * 12;
+      const payment = r > 0 ? (balance * r) / (1 - Math.pow(1 + r, -n)) : balance / n;
+      const newBalance = yearsLeft === 1 ? 0
+        : r > 0 ? balance * Math.pow(1 + r, 12) - (payment * (Math.pow(1 + r, 12) - 1)) / r
+        : balance - payment * 12;
+      const payments = payment * 12;
+      return { balance: newBalance, payments, interest: payments - (balance - newBalance) };
     }
 
     /**
      * Pure simulation: takes the input state, returns every number the page shows.
      * All wealth figures are after debt, selling costs and tax, as if liquidated that year.
+     *
+     * shock (optional) adds bad events for the risk panels:
+     *   rateRise        points added to the mortgage rate from year 2 on
+     *   rentLossMonths  months of unpaid rent in year 2
+     *   repairCost      one-time uninsured cost in year 2, with no tax relief
+     *   stockCrash      share of stock value lost in the final year
+     *   homeDrop        share of property value lost in the final year
+     *   creditFrozen    true: no further borrowing after the first day
      */
-    function simulate(s) {
+    function simulate(s, shock = {}) {
       const sellPct = s.sellingCost / 100;
       const ltvRatio = s.targetLtv / 100;
       const g = s.homeGrowth / 100;
@@ -619,11 +672,11 @@
       // Taxable stock account: dividends taxed yearly, growth taxed on liquidation.
       // A negative balance means money put into the property that could have been invested instead.
       const openAccount = (amount) => ({ value: amount, acb: amount });
-      const growAccount = (a, contribution) => {
+      const growAccount = (a, contribution, yearReturn = rStock) => {
         const dividends = a.value * divYield;
         const reinvested = dividends * (1 - tax);
         return {
-          value: a.value * (1 + rStock - divYield) + reinvested + contribution,
+          value: a.value * (1 + yearReturn - divYield) + reinvested + contribution,
           acb: a.acb + reinvested + contribution
         };
       };
@@ -638,19 +691,16 @@
       const annualRent = s.rentMonthly * 12;
       const annualCosts = s.taxAnnual + (s.insuranceMonthly + s.otherMonthly) * 12;
       // The amounts entered are for year 1; growth starts in year 2
-      const noiInYear = (t) =>
-        annualRent * Math.pow(1 + s.rentGrowth / 100, t - 1) - annualCosts * Math.pow(1 + s.costGrowth / 100, t - 1);
+      const noiInYear = (t) => {
+        const paidShare = t === 2 ? 1 - (shock.rentLossMonths || 0) / 12 : 1;
+        return annualRent * Math.pow(1 + s.rentGrowth / 100, t - 1) * paidShare
+          - annualCosts * Math.pow(1 + s.costGrowth / 100, t - 1);
+      };
       const noi = noiInYear(1);
       const afterTaxCashFlow = (income, payments, interest) => income - payments - tax * (income - interest);
 
       const netProceedsToday = saleValue(s.propertyValue) - s.mortgageBalance;
       const startDebt = Math.max(s.propertyValue * ltvRatio, s.mortgageBalance);
-
-      // Level monthly payment on the standard 25-year mortgage
-      const rm = rate / 12;
-      const monthlyPayment = rm > 0
-        ? (s.mortgageBalance * rm) / (1 - Math.pow(1 + rm, -300))
-        : s.mortgageBalance / 300;
 
       let sellAcct = openAccount(netProceedsToday);
       let stdSide = openAccount(0);
@@ -661,28 +711,32 @@
 
       const rows = [];
       for (let t = 0; t <= s.years; t++) {
-        const propVal = s.propertyValue * Math.pow(1 + g, t);
+        const lastYear = t > 0 && t === s.years;
+        const propVal = s.propertyValue * Math.pow(1 + g, t) * (lastYear ? 1 - (shock.homeDrop || 0) : 1);
         let stdCf = 0;
         let ltvCf = 0;
 
         if (t > 0) {
-          // Standard hold: principal + interest, until the mortgage is paid off after year 25
-          const newBal = remainingBalance25Yr(s.mortgageBalance, s.mortgageRate, t);
-          const payments = t <= 25 ? monthlyPayment * 12 : 0;
-          stdCf = afterTaxCashFlow(noiInYear(t), payments, payments - (stdBal - newBal));
-          stdBal = newBal;
+          const yearRate = rate + (t >= 2 ? (shock.rateRise || 0) / 100 : 0);
+          const yearReturn = lastYear && shock.stockCrash ? -shock.stockCrash : rStock;
+          const oneTimeCost = t === 2 ? shock.repairCost || 0 : 0;
+
+          // Standard hold: principal + interest, paid off after year 25
+          const year = mortgageYear(stdBal, yearRate, 25 - (t - 1));
+          stdCf = afterTaxCashFlow(noiInYear(t), year.payments, year.interest) - oneTimeCost;
+          stdBal = year.balance;
 
           // Constant LTV: interest only, on the debt carried through the year
-          const interest = debt * rate;
-          ltvCf = afterTaxCashFlow(noiInYear(t), interest, interest);
+          const interest = debt * yearRate;
+          ltvCf = afterTaxCashFlow(noiInYear(t), interest, interest) - oneTimeCost;
 
-          const newDebt = Math.max(debt, propVal * ltvRatio);
-          recycled = growAccount(recycled, newDebt - debt);
+          const newDebt = shock.creditFrozen ? debt : Math.max(debt, propVal * ltvRatio);
+          recycled = growAccount(recycled, newDebt - debt, yearReturn);
           debt = newDebt;
 
-          sellAcct = growAccount(sellAcct, 0);
-          stdSide = growAccount(stdSide, stdCf);
-          ltvSide = growAccount(ltvSide, ltvCf);
+          sellAcct = growAccount(sellAcct, 0, yearReturn);
+          stdSide = growAccount(stdSide, stdCf, yearReturn);
+          ltvSide = growAccount(ltvSide, ltvCf, yearReturn);
         }
 
         const property = saleValue(propVal);
@@ -690,6 +744,8 @@
           year: t,
           propVal,
           debt,
+          saleNet: property,
+          stdBal,
           recycledStocks: recycled.value,
           stdCf,
           ltvCf,
@@ -999,6 +1055,162 @@
     });
     // Phones start with the table closed to keep the page short
     if (window.matchMedia('(max-width: 639px)').matches) setTableOpen(false);
+
+    // ----- Risk panels -----
+    // How bad each example event is. Change these to make the examples milder or harsher.
+    const RISK = {
+      rateRise: 3,          // percentage points
+      rentLossMonths: 6,
+      repairShare: 0.05,    // of today's property value
+      stockCrash: 0.35,
+      lowerReturn: 3,       // percentage points a year
+      homeDrop: 0.2
+    };
+
+    // Each risk: title, explanation, the shock to run, and the year whose cash flow to show
+    function risksFor(strategy, s) {
+      const repairCost = s.propertyValue * RISK.repairShare;
+      const newRate = fmtPct(s.mortgageRate + RISK.rateRise, 2);
+      const pct = (x) => Math.round(x * 100) + '%';
+      const isLtv = strategy === 'ltv';
+
+      const crash = {
+        title: `Stocks crash ${pct(RISK.stockCrash)} just before you need the money`,
+        text: isLtv
+          ? 'Your stocks shrink, but the loan you took out to buy them does not. You still owe every dollar.'
+          : 'All your money is in stocks, so a crash at the wrong time hits everything. Waiting for a recovery can take years.',
+        shock: { stockCrash: RISK.stockCrash }
+      };
+      if (strategy === 'sell') {
+        return [
+          crash,
+          {
+            title: `Stocks return ${RISK.lowerReturn} points less every year`,
+            text: `You assumed ${fmtPct(s.stockReturn, 2)} a year. A long stretch of weaker returns does more damage than it seems, because the loss compounds.`,
+            shock: {},
+            change: { stockReturn: s.stockReturn - RISK.lowerReturn }
+          }
+        ];
+      }
+
+      const rates = {
+        title: `Interest rates jump ${RISK.rateRise} points`,
+        text: isLtv
+          ? `Your rate goes from ${fmtPct(s.mortgageRate, 2)} to ${newRate} from year 2 on. Interest-only debt never shrinks, so you pay the higher rate on the full loan.`
+          : `Your rate goes from ${fmtPct(s.mortgageRate, 2)} to ${newRate} from year 2 on, and your payment is reset. With a fixed rate, this would hit when you renew.`,
+        shock: { rateRise: RISK.rateRise },
+        cashYear: 2
+      };
+      const tenant = {
+        title: `The renter stops paying for ${RISK.rentLossMonths} months`,
+        text: 'The mortgage, property tax and insurance are still due. Eviction can take months, and legal fees and damage would come on top of this.',
+        shock: { rentLossMonths: RISK.rentLossMonths },
+        cashYear: 2
+      };
+      const repair = {
+        title: `An unexpected ${fmtCurrency(repairCost)} loss`,
+        text: 'For example a failed roof or foundation, a flood or a lawsuit that insurance does not cover. You need the cash right away. The effect by the end is bigger than the loss itself, because that money could have been growing.',
+        shock: { repairCost }
+      };
+      const drop = {
+        title: `Home prices fall ${pct(RISK.homeDrop)} just before you sell`,
+        text: isLtv
+          ? 'You keep borrowing as the price rises, so there is little cushion when it falls. The lender can also refuse to renew or lend more.'
+          : 'Paying down the mortgage gives you some cushion, but a fall in price comes straight out of your share.',
+        shock: { homeDrop: RISK.homeDrop },
+        checkDebt: true
+      };
+      if (!isLtv) {
+        return [rates, tenant, repair, drop, {
+          title: 'All of these happen together',
+          text: 'Bad events often come in groups. A recession can bring job losses, unpaid rent and falling prices at the same time.',
+          shock: { ...rates.shock, ...tenant.shock, ...repair.shock, ...drop.shock },
+          cashYear: 2,
+          checkDebt: true
+        }];
+      }
+      const frozen = {
+        title: 'The lender stops letting you borrow more',
+        text: 'This strategy depends on borrowing again every year. Lenders can freeze or cut a credit line, often in a downturn.',
+        shock: { creditFrozen: true }
+      };
+      return [rates, tenant, repair, crash, drop, frozen, {
+        title: 'Rates jump, rent stops, a big loss hits, and both markets fall',
+        text: 'This is the main danger of borrowing to invest: the losses stack up while the debt stays the same.',
+        shock: { ...rates.shock, ...tenant.shock, ...repair.shock, ...crash.shock, ...drop.shock },
+        cashYear: 2,
+        checkDebt: true
+      }];
+    }
+
+    const STRATEGY = {
+      sell: { name: 'Sell and stocks', wealth: 'sellWealth' },
+      std: { name: 'Standard hold', wealth: 'stdWealth', cash: 'stdCf', debt: 'stdBal' },
+      ltv: { name: 'Constant LTV', wealth: 'ltvWealth', cash: 'ltvCf', debt: 'debt' }
+    };
+
+    function openRisks(key) {
+      const s = getState();
+      const st = STRATEGY[key];
+      const base = simulate(s).rows;
+      const baseEnd = base[s.years][st.wealth];
+      const perMonth = (n) => fmtSignedCurrency(n / 12) + '/mo';
+
+      const cards = risksFor(key, s).map((risk) => {
+        const rows = simulate({ ...s, ...risk.change }, risk.shock).rows;
+        const end = rows[s.years];
+        const diff = end[st.wealth] - baseEnd;
+        const lines = [`
+          <div class="flex flex-wrap items-baseline justify-between gap-x-3">
+            <span class="text-slate-600">Wealth in year ${s.years}</span>
+            <span class="tabular-nums"><span class="text-slate-500">${fmtCurrency(baseEnd)} →</span> <strong>${fmtCurrency(end[st.wealth])}</strong>
+              <strong class="${diff < 0 ? 'text-rose-700' : 'text-emerald-700'}">(${fmtSignedCurrency(diff)})</strong></span>
+          </div>`];
+        if (risk.cashYear) {
+          lines.push(`
+          <div class="flex flex-wrap items-baseline justify-between gap-x-3">
+            <span class="text-slate-600">After-tax cash flow in year ${risk.cashYear}</span>
+            <span class="tabular-nums"><span class="text-slate-500">${perMonth(base[risk.cashYear][st.cash])} →</span> <strong>${perMonth(rows[risk.cashYear][st.cash])}</strong></span>
+          </div>`);
+        }
+        const shortfall = risk.checkDebt ? end[st.debt] - end.saleNet : 0;
+        const warning = shortfall > 0
+          ? `<p class="text-rose-800 font-semibold">The sale alone would leave you ${fmtCurrency(shortfall)} short of repaying the loan. ${key === 'ltv' ? 'You would have to sell stocks to cover it.' : 'You would have to find the rest elsewhere.'}</p>`
+          : '';
+        return `
+          <section class="border border-slate-200 rounded-xl p-4 space-y-2 text-sm">
+            <h3 class="font-bold text-slate-900">${risk.title}</h3>
+            <p class="text-slate-600 leading-relaxed">${risk.text}</p>
+            <div class="bg-slate-50 rounded-lg px-3 py-2 space-y-1">${lines.join('')}</div>
+            ${warning}
+          </section>`;
+      });
+
+      el('riskTitle').textContent = 'Risks: ' + st.name;
+      el('riskBody').innerHTML = `
+        <p class="text-sm text-slate-600 leading-relaxed">Based on the numbers you entered. These are examples for learning, not predictions. Real events can be milder or worse.</p>
+        ${cards.join('')}
+        ${key === 'sell' ? '<p class="text-sm text-slate-600 leading-relaxed">Mortgage rates, renters and repairs no longer affect you once the property is sold. You also give up the rent and any future rise in its price.</p>' : ''}`;
+      const dialog = el('riskDialog');
+      if (dialog.showModal) dialog.showModal();
+      else dialog.setAttribute('open', ''); // very old browsers
+      dialog.scrollTop = 0;
+      document.documentElement.style.overflow = 'hidden';
+    }
+
+    function closeRisks() {
+      const dialog = el('riskDialog');
+      if (dialog.close) dialog.close();
+      else dialog.removeAttribute('open');
+      document.documentElement.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-risk]').forEach((btn) => {
+      btn.addEventListener('click', () => openRisks(btn.dataset.risk));
+    });
+    el('riskClose').addEventListener('click', closeRisks);
+    el('riskDialog').addEventListener('click', (e) => { if (e.target === el('riskDialog')) closeRisks(); }); // tap outside
+    el('riskDialog').addEventListener('close', () => { document.documentElement.style.overflow = ''; }); // Esc key
 
     // Drag or tap anywhere on a slider. Vertical swipes still scroll the page.
     document.querySelectorAll('input[type="range"]').forEach((input) => {
